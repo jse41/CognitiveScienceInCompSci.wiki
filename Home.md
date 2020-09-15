@@ -9,4 +9,4 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 [[A Model of Empathy to Shape Trolley Problem Moral Judgements|A Model of Empathy to Shape Trolley Problem Moral Judgements]]
 
 ### Video Games
-[[Cultural Framing of Computer / Video Games|Cultural Framing of Computer / Video Games]]
+[[Cultural Framing of Computer / Video Games|Cultural Framing of Computer Video Games]]
