@@ -1,0 +1,4 @@
+# Cultural Framing of Computer / Video Games
+
+# References 
+\[1\] *[Cultural Framing of Computer / Video Games](https://d1wqtxts1xzle7.cloudfront.net/51033216/41-Game_20Studies_200102__20Cultural_20framing_20of_20computer_video.pdf?1482513861=&response-content-disposition=inline%3B+filename%3DCultural_framing_of_computer_video_games.pdf&Expires=1599791445&Signature=QL~2ju-~IGMS8Pvy3sZRGC6Btk1~KqNS~SiWJ3GZfytY-UG0jEBXsLhzSDzmk-foz4Dsz1Q-lLXmCnvrwAt3k9IIYyOOB6nFUqSt1TUYfqyccDPnO5IKGnIR2~wNUuOvb8pSKXyOkTmwL46Dm0YdtCIjvyJERRWXMMh4RF4ncx-8OxeuPd2cNSJXP0wCGUlBOAcLwZup3z6XVmPyxeNTN2DIWrYdqQqNlG7sGHBrxuFL4u8l1DxBYxRhHkWlsWdEqS9tNKGKky1UxyqHvPp9OEW2DU6Xq~jbuKaIiB5~jgLVi-V4r4Iuc9wIWvjPyC0jjBEZLherF0oY9YqY8fBYGw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)*, The Internation Jounral of Computer Game Research, 07/01/2002, Squire K. 
