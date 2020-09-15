@@ -16,3 +16,19 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 
 ### Video Games
 [[Cultural Framing of Computer / Video Games|Cultural Framing of Computer Video Games]]
+
+## Topics To Explore
+- Trolley Problem
+    - Always a good introduction, and ties very well into autonomous cars 
+    - Can lead into slightly more advanced topics of how computers should address empathy 
+- Embodiment and Robotics 
+    - Robotics is a big area where the understandings of how humans operate are tested
+    - Papers on robotics that explore how non-precise “tendons” make walking easier
+- Artificial intelligence
+    - The idea of Neural Networks was born out of the field of Cognitive Science 
+    - Kind of explain both of them and how they relate 
+- Science Fiction 
+- Video games
+    - How they are framed, how the rely on human instincts but bend the rules 
+    - Tie it back to Framing and AI 
+- A look into AI and teamwork 
