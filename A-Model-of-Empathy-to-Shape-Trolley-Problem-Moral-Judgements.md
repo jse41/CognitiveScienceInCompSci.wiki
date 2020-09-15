@@ -1,4 +1,14 @@
 # A Model of Empathy to Shape Trolley Problem Moral Judgements
+This paper examined the classic Trolley Problem and how a system could be programmed in a way to attempt to make these empathy rooted decisions.  Unsurprisingly, Utilitarianism was mentioned as one of the perceived moral frameworks for Artificial Intelligences (AIs) to model ethical decision making. This was not surprising as basing decisions off of strictly maximizing utility is something that sounds straightforward in programmatic approaches. What was interesting about this paper was the consideration of the Principle of Double Effect (PDE) as a framework for moral decision making. 
+> The Principle of Double Effect recognizes that a given action may have positive and negative effects and that negative effects that are a means (as opposed to a side-effect) lead to a lower permissibility judgment.  
+
+The team used this approach in addition to balancing the utilitarian perspective to create a predicted `Moral Expectation (ME)` value that could be compared with the likelihood of people's decisions in various versions of the trolley problem. From some tuning of the weights of these different moral frameworks, they were able to have an algorithm that somewhat mirrored the human responses. There were still larger discrepancies especially surrounding the idea of sacrificing oneself, as the system seemed to value their own "life" higher than that of others. The research team addressed the difficulty of this task given that even among people, age, group, education, and many other factors play into the decision, so modeling after humans is still very different than actually creating a system capable of making its own empathic decisions. 
+
+## My Thoughts on the Paper
+This is one of the first Computer Science Papers I have read that actually addresses empathy in system decision making. It was not surprising to see Utilitarianism mentioned quickly as it does seem like the easiest to define. The attempt to take make a more wholistic system was quite interesting, but being trained to respond the same way as humans seem still very different than a system making its own decisions. I look forward to more papers like this one being published. 
+
+## Connections to Other Works
+I read a news article about how Autonomous Cars are likely programmed to value the lives of their passengers more highly than those in the surrounding (for corporate reasons of course). This paper I thought would be an interesting join approach, where whoever implements this more advanced empathetic engine would be able to fine-tune how they want the system to value different attributes. This makes it less of a binary decision tree and slightly more complex.
 
 # References
 \[1\] *[A Model of Empathy to Shape Trolley Problem Moral Judgements](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7344559)*, IEEE, 2015, Wilson J. R., Scheutz M.
