@@ -18,9 +18,13 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 [[Cultural Framing of Computer / Video Games|Cultural Framing of Computer Video Games]]
 
 ## Opinions
-Sometimes when I'm going about my daily life, I stumble across conversations, articles, or ideas that I feel are relating to the intersection of both of these disciplines and I want to just document my thoughts or beliefs about them. 
+Sometimes when I'm going about my daily life, I stumble across conversations, articles, or ideas that I feel are relating to the intersection of both of these disciplines and I want to just document my thoughts or beliefs about them. These are dated and revisited to show changing thoughts as concepts grow and more learning occurs. 
 
-[[Origins of Morality|Opinion Origins of Morality]]
+### [[Origins of Morality|Opinion Origins of Morality]]
+A look into morality from a Cognitive Science perspective which makes it seem so daunting for it to ever be re-created. 
+
+### [[The AI|Opinion Artificial Intelligence]]
+Artificial Intelligence and why I'm not too scared of it taking over (quite yet at least). 
 
 
 ## Topics To Explore
