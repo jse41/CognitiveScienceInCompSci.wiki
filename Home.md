@@ -17,6 +17,12 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 ### Video Games
 [[Cultural Framing of Computer / Video Games|Cultural Framing of Computer Video Games]]
 
+## Opinions
+Sometimes when I'm going about my daily life, I stumble across conversations, articles, or ideas that I feel are relating to the intersection of both of these disciplines and I want to just document my thoughts or beliefs about them. 
+
+[[Origins of Morality|Opinion Origins of Morality]]
+
+
 ## Topics To Explore
 - Trolley Problem
     - Always a good introduction, and ties very well into autonomous cars 
