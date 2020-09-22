@@ -9,7 +9,7 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 [[A Model of Empathy to Shape Trolley Problem Moral Judgements|A Model of Empathy to Shape Trolley Problem Moral Judgements]]
 
 ### Robotics 
-*Papers to come* 
+[[A New Generation of Bio-Inspired Tendon-Driven Robots that Teach Themselves|Bio-Inspired Tendon-Driven Learning Robots]]
 
 ### Science Fiction 
 *Papers to come*
