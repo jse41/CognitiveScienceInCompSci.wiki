@@ -11,6 +11,8 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 ### Robotics 
 [[A New Generation of Bio-Inspired Tendon-Driven Robots that Teach Themselves|Bio-Inspired Tendon-Driven Learning Robots]]
 
+[[The Relation between Motor Skill and Cognitive Skills|The Relation between Motor Skill and Cognitive Skills]]
+
 ### Science Fiction 
 *Papers to come*
 
