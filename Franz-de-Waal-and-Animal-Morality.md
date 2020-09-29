@@ -2,13 +2,13 @@
 
 ## Moral Behavior in Animals 
 
-de Waal has done extensive research about morality in specifically primates, mostly chimpanzees, who are some of our own closest genetic kin. Here he finds a seemingly innate sense of fairness existing in animals, where animals are willing to cooperate to make sure they are all able to survive. It goes beyond this so much so that they understand reciprocation, and even the demanding of fairness to exist among their own species. \[[1](References)\]\[[2](References)\]
+de Waal has done extensive research about morality in specifically primates, mostly chimpanzees, who are some of our own closest genetic kin. Here he finds a seemingly innate sense of fairness existing in animals, where animals are willing to cooperate to make sure they are all able to survive. It goes beyond this so much so that they understand reciprocation, and even the demanding of fairness to exist among their own species. This is interesting as it opposes the "Man is Wolf to Man" idea which still to this day is echoed as our deepest defining characteristics and used across all sorts of professions from politics to economists. \[[1](References)\]\[[2](References)\]
 
 
 
-## The Existence of the Alpha Male and Learning Algorithms 
+## The Existence of the Alpha Male 
 
-There is a lot of energy in the Computer Science world right now on how to improve learning algorithms. This typically comes from combining attributes of multiple already strong performing algorithms, to create an even better performing algorithm. Patents are being issued to those who have turned to biology to find learning algorithms where the best performance models are coupled like DNA strands, where the two top-performing algorithms are joined. The idea of the alpha male being wrongly depicted that de Waal spoke of seems to be relevant here. What is interesting in de Waal's findings is that it is not necessarily strength that determines an alpha male, but what is far more important is the perception by others and connections among the group. I think this idea will be very important in the coming years for Computer Science. There is a lot of energy going into distributed active learning, and if instead of trying to find a model that dominates the rest, the idea of having a society of models, where they learn together and make decisions based on a group, seems extremely promising. I think this acknowledgment of others. \[[3](References)\]
+de Waal also did significant research following the hierarchy of order in chimpanzee communities which he was studying. Here he attempts to correct the perception of the term "Alpha Male" which he coined in his original research, moving the term towards its natural meaning of that which is control. The chimpanzee who is in control is not always the strongest, even though at times it can be, but normally it has far more to do with social behavior. The social behavior of the chimpanzees is interesting as it shows the importance of relationships and generosity.  \[[3](References)\]
 
 # References
 \[1\] *[Moral Behavior in Animals](https://www.ted.com/talks/frans_de_waal_moral_behavior_in_animals#t-9130)*, TED, 11/2011, de Waal, F. 
