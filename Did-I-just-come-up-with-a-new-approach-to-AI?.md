@@ -1,0 +1,2 @@
+# Communal Learning
+This probably isn't a new idea, and I know the idea of consensus is very common even in things as basic as cluster decisions, but at least I was never taught and haven't seen this approach used in AI. Maybe it is because it doesn't promise the same results every time, which leads into the argument of what "smart" artificial intelligence really is. But if learning happened in distributed but compatible nodes, there is an opportunity for decision making to be made like groups of animals in the wild, a step towards more biological decision making. 
