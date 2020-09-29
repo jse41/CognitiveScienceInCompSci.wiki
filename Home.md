@@ -8,6 +8,12 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 ### AI
 [[A Model of Empathy to Shape Trolley Problem Moral Judgements|A Model of Empathy to Shape Trolley Problem Moral Judgements]]
 
+### Learning
+[[The Cognition Behind Spontaneous String Pulling in Crows|An Investigation into the Cognition Behind Spontaneous String Pulling in New Caledonian Crows]]
+
+### Morality 
+[[Franz de Waal and Animal Morality|Franz de Waal and Animal Morality]]
+
 ### Robotics 
 [[A New Generation of Bio-Inspired Tendon-Driven Robots that Teach Themselves|Bio-Inspired Tendon-Driven Learning Robots]]
 
@@ -28,6 +34,8 @@ A look into morality from a Cognitive Science perspective which makes it seem so
 ### [[The AI|Opinion Artificial Intelligence]]
 Artificial Intelligence and why I'm not too scared of it taking over (quite yet at least). 
 
+### [[Did I just come up with a new approach to AI?|Did I just come up with a new approach to AI?]]
+We continue to build on the shoulders of giants. Machine Learning has been using models on individual agents and breeding the best performing algorithms, but what if instead we modeled realistically using many agents and breeding those that were most compatible instead of just the best. Beyond this, one could query the group for decision aside from just one agent.  
 
 ## Topics To Explore
 - Trolley Problem
@@ -40,7 +48,10 @@ Artificial Intelligence and why I'm not too scared of it taking over (quite yet 
     - The idea of Neural Networks was born out of the field of Cognitive Science 
     - Kind of explain both of them and how they relate 
 - Science Fiction 
+     - **An exploration into life in a simulation, what does that mean AI has come to?** 
 - Video games
-    - How they are framed, how the rely on human instincts but bend the rules 
+    - How they are framed, how they rely on human instincts but bend the rules 
     - Tie it back to Framing and AI 
 - A look into AI and teamwork 
+- **Bettering Cognitive Science through Computer Science?**
+     - A look into Computer Science to see what it can yield to help better understand the brain 
