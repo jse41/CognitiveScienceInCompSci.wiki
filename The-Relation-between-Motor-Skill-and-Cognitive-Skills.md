@@ -1,4 +1,4 @@
-# The Relation between Motor Skills and Cognitive SKills in 4-16 Year Old typically developing Children 
+# The Relation between Motor Skills and Cognitive Skills in 4-16 Year Old typically developing Children 
 *Full Reflection Coming Soon*
 
 ## Thoughts on the Paper
