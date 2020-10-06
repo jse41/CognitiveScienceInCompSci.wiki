@@ -1,5 +1,3 @@
-# Meeting with Professor Lewicki 
-
 # Using Neural Models to Derive the Brain Connections 
 
 ## Summary of Research
@@ -20,3 +18,5 @@ Embodiment needs to be addressed, and I think this area of research is the first
 
 ## My Thoughts 
 
+# References 
+[Professor Michael Lewicki](https://engineering.case.edu/profiles/msl88), Case Western Reserve University, Department of Computer and Data Science. 
