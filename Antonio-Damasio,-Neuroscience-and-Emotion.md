@@ -8,7 +8,11 @@ He hypothesized about theories explaining the evolved existence of feelings and 
 
 > We are not thinking machines, we are feeling machines that think. 
 
+Damasio describes emotions as "being deployed" in reaction to feelings. This is because living beings have been *feeling* for such a long time. This allows them to have these immediate responses to circumstances that beings find themselves in. It helps animals survive by using learned or natural responses to help avoid danger as well as reproduce. He describes humans and consciousness as going one step further by being able to intervene before these immediate emotions cause responses to feelings. We have the ability to pause, apply logic, and reason for our feelings, before carrying out our emotions. 
 
+## Embodiment and Self 
+
+Damasio has been exploring the idea of self and consciousness. Consciousness is complicated and difficult to describe aside from when it exists and when it stops (like during deep sleep), but the ability to resume consciousness after times without it seems unique. Damasio goes on to speculate the self is grounded in the body, as that is what truly doesn't change between conscious sessions. Also through research with those injured in specific parts of the brain, he found that the brainstem, which connects the body to the brain, has some very unique qualities. Injuries to one aspect of the brainstem seem to cause the end of consciousness and result in a vegetative state. Injury to a different, but regionally very close, area of the brainstem results in paralysis but completely preserved brain function. This aided Damasio's beliefs go even further than embodied cognition, saying that the body is not only necessary for thought but also core the existence of a self. 
 
 # References 
 
