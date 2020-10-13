@@ -8,7 +8,7 @@ My name is Jacob Engelbrecht, and I am a Computer Science Major, Cognitive Scien
 ### [[Professor Lewicki and Modeling Human Brain Functions|Professor Lewicki and Modeling Human Brain Function]]
 I took the opportunity to meet with a professor whose research is about the intersection between Computer Science and Neuroscience, which has a lot of overlap with what this project is all about. We discussed how learning goes beyond only neurons and how the brain has evolved to as energy efficient as it is. 
 
-### [[Antonio Damasio|Antonio Damasio, Neuroscience and Emotion]]
+### [[Antonio Damasio, Neuroscience and Emotion|Antonio Damasio, Neuroscience and Emotion]]
 I think I found the researcher who is working on some of what most interests me. He explores the ideas of emotion, feelings, self, and their base in the human brain. From here he speculates about what needs to happen in computer science and robotics to even start considering being able to simulate true intelligence. 
 
 ## Reading Reflections 
