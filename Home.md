@@ -26,6 +26,8 @@ I think I found the researcher who is working on some of what most interests me.
 
 [[The Relation between Motor Skill and Cognitive Skills|The Relation between Motor Skill and Cognitive Skills]]
 
+[[Homeostasis and soft Robotics in the Design of Feeling Machines|Homeostasis and soft robotics in the design of feeling machines]]
+
 ### Science Fiction 
 *Papers to come*
 
