@@ -46,6 +46,9 @@ Artificial Intelligence and why I'm not too scared of it taking over (quite yet 
 ### [[Did I just come up with a new approach to AI?|Did I just come up with a new approach to AI?]]
 We continue to build on the shoulders of giants. Machine Learning has been using models on individual agents and breeding the best performing algorithms, but what if instead we modeled realistically using many agents and breeding those that were most compatible instead of just the best. Beyond this, one could query the group for decision aside from just one agent.  
 
+### [[Struggles with Intelligence|Opinion Intelligence]] 
+Intelligence has been an underlying concept of so much of this exploration, so we mine as well address the elephant in the room. Intelligence is an ill-defined, human-centric idea where we will not let anyone else win. In my opinion, we already have intelligent machines, but we will never have a machine more intelligent than a human. 
+
 ## Topics To Explore
 - Trolley Problem
     - Always a good introduction, and ties very well into autonomous cars 
